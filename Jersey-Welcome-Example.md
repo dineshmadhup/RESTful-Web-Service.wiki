@@ -14,13 +14,10 @@ _**Java File in above Package:**_
 
 package org.dinesh.softarica.productService.resources;
 
-import javax.ws.rs.GET;
-
-import javax.ws.rs.Path;
-
-import javax.ws.rs.Produces;
-
-import javax.ws.rs.core.MediaType;
+import javax.ws.rs.GET; <br>
+import javax.ws.rs.Path; <br>
+import javax.ws.rs.Produces; <br>
+import javax.ws.rs.core.MediaType; <br>
 
 @Path("/products") <br>
 public class ProductResource {
@@ -33,10 +30,10 @@ public class ProductResource {
 
 }
 
-Note: There are three annotations used in project named “Welcome Products:
-@Path(“/products")
-@GET
-@Produces(MediaType.TEXT_PLAIN)
+Note: There are three annotations used in project named “Welcome Products: <br>
+@Path(“/products") <br>
+@GET <br>
+@Produces(MediaType.TEXT_PLAIN) <br>
 
 **How it works:**
 
