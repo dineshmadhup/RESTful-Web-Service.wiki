@@ -20,7 +20,7 @@
 
 <br>
 
-<p>If you don't see as advised in step-4, then you need to add one. Go ahead and press "Add Archtype" button and fill the form as shown in below diagram and press OK.</p><span>You can find and choose latest version of archetype. At this moment 2.16 is latest one.</span>
+<p>If you don't see as advised in step-4, then you need to add one. Go ahead and press "Add Archtype" button and fill the form as shown in below diagram and press OK. You can find and choose latest version of archetype. At this moment 2.16 is latest one.</p>
 ![](http://www.softarica.com/wp-content/uploads/2016/12/REST-PRODUCT-5.png)
 
 **Step:5**
