@@ -9,9 +9,9 @@ Date Created => created <br>
 
 In Java we have defined the Product features with the help of Constructors and and some methods - setters and getters as shown below:
 
-Package: org.dinesh.softarica.productService.model
+**Package: org.dinesh.softarica.productService.model**
 
-Product.java
+**Product.java**
 
 @XmlRootElement <br>
 public class Product {
@@ -71,28 +71,21 @@ public class Product {
 Here you notice the notation we have used @XmlRootElement
 
 
-The @XmlRootElement annotation can be used with the following program elements:
-	•	a top level class
-	•	an enum type
+The @XmlRootElement annotation can be used with the following program elements: <br>
+	•	a top level class <br>
+	•	an enum type <br>
 
 
 When a top level class or an enum type is annotated with the @XmlRootElement annotation, then its value is represented as XML element in an XML document.
 
 
-Step: 2
+### Step: 2
 
 Now the Product is needed to be stored in databases. Rather than creating database using MySQL or SQL we have used Map to store the products.
 
-Package: org.dinesh.softarica.productService.database
+**Package: org.dinesh.softarica.productService.database**
 
-
-
-
-
-
-
-
-DatabaseClass.java
+**DatabaseClass.java**
 
 public class DatabaseClass {
 	
@@ -104,7 +97,7 @@ public class DatabaseClass {
 }
 
 
-Step: 3
+### Step: 3
 
 Now we create a service where we define some methods so that we can store product details in DatabaseClass.
 
@@ -129,13 +122,13 @@ public class ProductService {
 
 }
 
-Step: 4
+### Step: 4
 
 Creating resources
 
-package: org.dinesh.softarica.productService.resources;
+**package: org.dinesh.softarica.productService.resources;**
 
-ProductResource.java
+**ProductResource.java**
 
 @Path("/products")
 /* Adding Produces and Consumes annotation on class level */
@@ -155,19 +148,19 @@ public class ProductResource {
 }
 
 
-Result:
+### Result:
 
-The annotation we have used is:
+The annotation we have used is: <br>
 @Path(“/products”)
 
 on the top level of the class named ProductResource which contains method getProduct and annotated with @GET
 
 
-URL to check result:
+### URL to check result:
 
 http://localhost:8080/productService/webapi/products/
 
-Output:
+### Output:
 
 [
   {
