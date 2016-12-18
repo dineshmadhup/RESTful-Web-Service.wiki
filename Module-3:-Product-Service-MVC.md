@@ -130,11 +130,11 @@ Creating resources
 
 **ProductResource.java**
 
-@Path("/products")
-/* Adding Produces and Consumes annotation on class level */
-/* do not require at each individual method */
-@Consumes(MediaType.APPLICATION_JSON)
-@Produces(MediaType.APPLICATION_JSON)
+@Path("/products") <br>
+/* Adding Produces and Consumes annotation on class level */ <br>
+/* do not require at each individual method */ <br>
+@Consumes(MediaType.APPLICATION_JSON) <br>
+@Produces(MediaType.APPLICATION_JSON) <br>
 public class ProductResource {
 	
 	ProductService productService = new ProductService();
