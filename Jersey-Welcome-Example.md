@@ -8,7 +8,7 @@
 
 	org.dinesh.softarica.productService.resources
 
-****Java File in above Package: ****
+**Java File in above Package: **
 **ProductResource.java**
 
 package org.dinesh.softarica.productService.resources;
