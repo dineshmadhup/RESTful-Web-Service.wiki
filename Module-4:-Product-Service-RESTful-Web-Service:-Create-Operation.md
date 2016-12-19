@@ -1,4 +1,5 @@
-## Note: In this Module there is only change in code in STEP-3 (ProductService.java) and STEP-4 (ProductResource.java) compare to Module-2.
+## Note:
+In this Module there is only change in code in STEP-3 (ProductService.java) and STEP-4 (ProductResource.java) compare to Module-2.
 
 ### Step: 1
 
@@ -172,15 +173,12 @@ on the top level of the class named ProductResource which contains method getPro
 
 http://localhost:8080/productService/webapi/products/
 
-### Output:
+### Output is observed using Tool POSTMAN:
 
-[
-  {
-    "created": "2016-12-18T14:37:12.352",
-    "pid": 1,
-    "productName": "IPhone7",
-    "productPrice": "900"
-  }
-]
+By choosing POST operation we add the product:
+![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-CREATE-1.png)
+
+By choosing GET operation we verify that the product has been successfully added:
+![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-CREATE-2.png)
 
 Download: [Source Code](https://github.com/dineshmadhup/RESTful-Web-Service)
