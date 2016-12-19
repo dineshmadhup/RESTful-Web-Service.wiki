@@ -123,14 +123,14 @@ public class ProductService {
 		return new ArrayList<Product>(myProducts.values());
 	}
 
-        // Create operation
+    // Create operation
 	public Product addProduct(Product product) {
 		product.setPid(myProducts.size() + 1);
 		myProducts.put(product.getPid(), product);
 		return product;
 	}
 
-     // Update Product
+    // Update Product
 	public Product updateProduct(Product product) {
 		if(product.getPid() <= 0) {
 			return null;
@@ -163,9 +163,16 @@ public class ProductResource {
 		return productService.getAllProducts();
 	}
 
-        @POST
+    @POST
 	public Product addProduct(Product product) {
 		return productService.addProduct(product);
+	}
+
+    @PUT
+	@Path("/{productId}")
+	public Product updateProduct(@PathParam("productId") long pid, Product product) {
+		product.setPid(pid);
+		return productService.updateProduct(product);
 	}
 }
 
