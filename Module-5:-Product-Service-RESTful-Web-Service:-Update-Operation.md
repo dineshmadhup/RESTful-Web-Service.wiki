@@ -1,6 +1,8 @@
 ## Note:
 In this Module there is only change in code in STEP-3 (ProductService.java) and STEP-4 (ProductResource.java) compare to Module-2.
 
+In this demonstration we show you three operation which is: **Create, Read and Update**
+
 ### Step: 1
 
 **First of all we have created Product model which has some features which is:**
