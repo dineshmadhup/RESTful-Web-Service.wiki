@@ -191,10 +191,19 @@ http://localhost:8080/productService/webapi/products/
 
 ### Output is observed using Tool POSTMAN:
 
-By choosing POST operation we add the product:
-![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-CREATE-1.png)
+By choosing GET operation see the list of products:
+![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-UPDATE-1.png)
 
-By choosing GET operation we verify that the product has been successfully added:
-![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-CREATE-2.png)
+By choosing POST operation we add the product then perform the Update:
+![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-UPDATE-2.png)
+
+Total List of Products which we have added so far:
+![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-UPDATE-3.png)
+
+Lets Update the product whose pid is 3, product name is car and price 80,000 . We update name Hybrid car and price 100,000.
+![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-UPDATE-4.png)
+
+Final List after update:
+http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-UPDATE-5.png
 
 Download: [Source Code](https://github.com/dineshmadhup/RESTful-Web-Service)
