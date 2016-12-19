@@ -204,6 +204,6 @@ Lets Update the product whose pid is 3, product name is car and price 80,000 . W
 ![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-UPDATE-4.png)
 
 Final List after update:
-http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-UPDATE-5.png
+![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-UPDATE-5.png)
 
 Download: [Source Code](https://github.com/dineshmadhup/RESTful-Web-Service)
