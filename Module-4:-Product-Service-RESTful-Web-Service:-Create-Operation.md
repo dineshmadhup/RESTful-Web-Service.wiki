@@ -71,7 +71,7 @@ public class Product {
 
 }
 
-Here you notice the notation we have used @XmlRootElement
+Here you notice the annotation we have used @XmlRootElement
 
 
 The @XmlRootElement annotation can be used with the following program elements: <br>
