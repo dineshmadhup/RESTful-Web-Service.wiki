@@ -4,7 +4,7 @@
 
 [Module 1: Setup a Development Environment and get ready to write code.](https://github.com/dineshmadhup/RESTful-Web-Service/wiki/Module--1:-Setup-a-Development-Environment)
 
-[https://github.com/dineshmadhup/RESTful-Web-Service/wiki/Module--1:-Setup-a-Development-Environment](https://github.com/dineshmadhup/RESTful-Web-Service/wiki/Module-2:-Jersey-Welcome-Example)
+[Module 2: RESTful Web Service Welcome Example](https://github.com/dineshmadhup/RESTful-Web-Service/wiki/Module-2:-Jersey-Welcome-Example)
 
 [Module 3: READ Operation in RESTful Web Service.](https://github.com/dineshmadhup/RESTful-Web-Service/wiki/Module-3:-Product-Service-RESTful-Web-Service:-Read-Opeation)
 
