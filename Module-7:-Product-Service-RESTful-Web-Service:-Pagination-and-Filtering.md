@@ -296,22 +296,19 @@ http://localhost:8080/productService/webapi/products/
 By choosing GET operation see the list of products:
 ![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-UPDATE-1.png)
 
-By choosing POST operation we add the product then perform the Update:
-![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-UPDATE-2.png)
+Filtering: Lets Filter the product based on year: 2016
+![](http://www.softarica.com/wp-content/uploads/2016/12/Paginattion-Filtering-2.png)
 
-Total List of Products which we have added so far:
-![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-UPDATE-3.png)
+Filtering: But if we search product for year 2015 then we don't get any because there are no any product created in 2015.
+![](http://www.softarica.com/wp-content/uploads/2016/12/Paginattion-Filtering-3.png)
 
-Lets Update the product whose pid is 3, product name is car and price 80,000 . We update name Hybrid car and price 100,000.
-![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-UPDATE-4.png)
+Pagination: start=0 & size=1
+![](http://www.softarica.com/wp-content/uploads/2016/12/Paginattion-Filtering-4.png)
 
-Final List after update:
-![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-UPDATE-5.png)
+Pagination: start=0 & size=2
+![](http://www.softarica.com/wp-content/uploads/2016/12/Paginattion-Filtering-5.png)
 
-Lets Delete one product with pid 3:
-![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-DELETE-1.png)
-
-Final List after delete:
-![](http://www.softarica.com/wp-content/uploads/2016/12/POSTMAN-DELETE-2.png)
+Pagination: start=1 & size=1
+http://www.softarica.com/wp-content/uploads/2016/12/Paginattion-Filtering-6.png
 
 Download: [Source Code](https://github.com/dineshmadhup/RESTful-Web-Service)
